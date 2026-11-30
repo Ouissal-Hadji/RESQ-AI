@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="540" viewBox="0 0 720 540" fill="none">
+  <rect width="720" height="540" fill="#F7F5F0" />
+  <!-- Wall and floor support -->
+  <line x1="128" y1="74" x2="128" y2="454" stroke="#B9B2A5" stroke-width="4" stroke-linecap="round" />
+  <line x1="88" y1="454" x2="636" y2="454" stroke="#B9B2A5" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Supportive backrest pillow & under-knee bolster pillow -->
+  <rect x="134" y="218" width="66" height="196" rx="22" transform="rotate(-14 167 316)" fill="#DCE3E6" stroke="#102A35" stroke-width="2.5" />
+  <ellipse cx="456" cy="408" rx="48" ry="42" fill="#DCE3E6" stroke="#102A35" stroke-width="2.5" />
+
+  <!-- Seated/reclined adult in classic supported W-position -->
+  <!-- Head & neck supported back calmly -->
+  <circle cx="204" cy="144" r="36" fill="#F0DEC8" stroke="#102A35" stroke-width="2.5" />
+  <!-- Torso leaning comfortably against backrest -->
+  <path d="M208 184l76 176-66 44-52-186Z" fill="#3B5360" stroke="#102A35" stroke-width="2.5" stroke-linejoin="round" />
+  <!-- Pelvis, raised bent thigh & shin resting over knee cushion with feet flat -->
+  <path d="M220 398l88-16 144-96 86 146h34v22h-60l-68-124-118 86-106 12Z" fill="#546B76" stroke="#102A35" stroke-width="2.5" stroke-linejoin="round" />
+  <!-- Relaxed arm resting comfortably along hip/thigh -->
+  <path d="M214 214l56 124 84 8c8 1 14 7 12 14-2 7-8 10-18 10l-98-10-58-126" fill="#F0DEC8" stroke="#102A35" stroke-width="2.5" stroke-linejoin="round" />
+</svg>

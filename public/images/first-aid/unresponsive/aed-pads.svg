@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="540" viewBox="0 0 720 540" fill="none">
+  <rect width="720" height="540" fill="#F7F5F0" />
+  <!-- Plain unlabeled AED unit on viewer left -->
+  <rect x="46" y="294" width="118" height="146" rx="14" fill="#DCE3E6" stroke="#102A35" stroke-width="2.5" />
+  <rect x="60" y="308" width="90" height="72" rx="8" fill="#FFFFFF" stroke="#16A69A" stroke-width="2" />
+  <circle cx="105" cy="404" r="14" fill="#16A69A" />
+  <path d="M105 397v14" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Supine upper torso, shoulders, neck and head outline (anatomical right = viewer left, anatomical left = viewer right) -->
+  <path
+    d="M366 64c24 0 42 18 42 42 0 18-10 35-24 41v22c44 4 98 16 116 40 16 22 24 72 28 148l10 130H194l10-130c4-76 12-126 28-148 18-24 72-36 116-40v-22c-14-6-24-23-24-41 0-24 18-42 42-42Z"
+    fill="#F0DEC8"
+    stroke="#102A35"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+  <!-- Arm outlines resting clear to sides -->
+  <path d="M226 216c-18 32-24 128-24 270" stroke="#102A35" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M506 216c18 32 24 128 24 270" stroke="#102A35" stroke-width="2.5" stroke-linecap="round" />
+  <!-- Clavicle landmarks & faint sternal center reference -->
+  <path d="M268 186q44 14 86 10" stroke="#48606A" stroke-width="2" stroke-linecap="round" />
+  <path d="M464 186q-44 14-86 10" stroke="#48606A" stroke-width="2" stroke-linecap="round" />
+  <line x1="366" y1="196" x2="366" y2="390" stroke="#48606A" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.45" />
+
+  <!-- Electrode wires -->
+  <path d="M105 294C105 228 175 210 248 214" stroke="#102A35" stroke-width="2.5" fill="none" stroke-linecap="round" />
+  <path d="M126 294C144 440 315 478 446 396" stroke="#102A35" stroke-width="2.5" fill="none" stroke-linecap="round" />
+
+  <!-- Pad 1: Upper RIGHT chest below right collarbone -->
+  <rect x="242" y="204" width="76" height="96" rx="10" fill="#FFFFFF" stroke="#16A69A" stroke-width="3" />
+  <rect x="242" y="204" width="22" height="24" rx="6" fill="#16A69A" />
+
+  <!-- Pad 2: Lower LEFT lateral chest below left armpit -->
+  <g transform="rotate(-7 468 358)">
+    <rect x="432" y="310" width="72" height="96" rx="10" fill="#FFFFFF" stroke="#16A69A" stroke-width="3" />
+    <rect x="432" y="382" width="22" height="24" rx="6" fill="#16A69A" />
+  </g>
+</svg>

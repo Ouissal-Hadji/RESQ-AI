@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="540" viewBox="0 0 720 540" fill="none">
+  <rect width="720" height="540" fill="#F7F5F0" />
+  <line x1="80" y1="438" x2="640" y2="438" stroke="#B9B2A5" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Forearm -->
+  <path d="M84 328h94v102H84z" fill="#3B5360" stroke="#102A35" stroke-width="2.5" />
+  <path
+    d="M178 336c88-2 178 4 268 12l72-6c16-1 26 8 24 19-2 9-12 13-22 14l42 4c12 1 18 9 16 18-2 8-10 12-22 12l-46-1 22 6c9 3 13 11 9 18-4 7-13 9-24 6l-76-14c-88 8-176 12-263 10Z"
+    fill="#F0DEC8"
+    stroke="#102A35"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Original bottom dressing kept in place -->
+  <rect x="268" y="302" width="140" height="34" rx="6" fill="#FBF2F2" stroke="#B53B43" stroke-width="2.5" />
+  <rect x="304" y="310" width="68" height="18" rx="4" fill="#E2B4B7" />
+
+  <!-- Fresh clean second dressing layered cleanly ON TOP -->
+  <rect x="258" y="248" width="160" height="44" rx="8" fill="#FFFFFF" stroke="#16A69A" stroke-width="3" />
+  <line x1="272" y1="270" x2="404" y2="270" stroke="#DCE3E6" stroke-width="2" />
+
+  <!-- Rescuer arm and gloved hand pressing firmly atop the stacked pad -->
+  <path
+    d="M370 54l40 118c8 22 2 42-16 56-22 16-52 22-92 22h-46c-14 0-22-7-22-16 0-9 8-15 22-15h52l-4-24-48-124Z"
+    fill="#E8F6F4"
+    stroke="#102A35"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+</svg>

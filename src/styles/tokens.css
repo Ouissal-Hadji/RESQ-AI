@@ -1,0 +1,54 @@
+:root {
+  /* Core brand and surface palette */
+  --color-navy: #102A35;
+  --color-teal: #16A69A;
+  --color-teal-text: #0D786F;
+  --color-teal-hover: #0B635C;
+  --color-teal-soft: #E8F6F4;
+  --color-ivory: #F4F1EB;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #ECE8E0;
+
+  /* Semantic emergency coral */
+  --color-coral: #C94F56;
+  --color-coral-strong: #B53B43;
+  --color-coral-hover: #9C2E35;
+  --color-coral-soft: #FBF2F2;
+  --color-coral-border: #E2B4B7;
+
+  /* Neutral inks and borders */
+  --color-ink: #102A35;
+  --color-ink-muted: #48606A;
+  --color-border: #D7D2C8;
+  --color-border-strong: #B9B2A5;
+
+  /* Typography */
+  --font-sans: 'DM Sans', 'Noto Sans Arabic', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-arabic: 'Noto Sans Arabic', 'DM Sans', system-ui, sans-serif;
+
+  /* Strict type scale */
+  --text-12: 0.75rem;
+  --text-14: 0.875rem;
+  --text-16: 1rem;
+  --text-20: 1.25rem;
+  --text-24: 1.5rem;
+  --text-32: 2rem;
+  --text-48: 3rem;
+
+  /* 4px spacing scale */
+  --space-4: 0.25rem;
+  --space-8: 0.5rem;
+  --space-12: 0.75rem;
+  --space-16: 1rem;
+  --space-20: 1.25rem;
+  --space-24: 1.5rem;
+  --space-32: 2rem;
+  --space-48: 3rem;
+  --space-64: 4rem;
+
+  /* Geometry and elevation */
+  --radius: 10px;
+  --container-max: 72.5rem;
+  --shadow-overlay: 0 1px 2px rgba(16, 42, 53, 0.06);
+  --transition-fast: 140ms ease-out;
+}

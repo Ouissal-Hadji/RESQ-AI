@@ -1,0 +1,39 @@
+{
+  "id": "/",
+  "name": "RESQ AI",
+  "short_name": "RESQ AI",
+  "description": "Multilingual emergency and first-aid companion for structured emergency pathways and responder handoff preparation.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "dir": "auto",
+  "background_color": "#F4F1EB",
+  "theme_color": "#102A35",
+  "categories": ["medical", "utilities"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

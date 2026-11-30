@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="540" viewBox="0 0 720 540" fill="none">
+  <rect width="720" height="540" fill="#F7F5F0" />
+  <rect x="86" y="344" width="248" height="22" rx="6" fill="#DCE3E6" stroke="#102A35" stroke-width="2.5" />
+
+  <!-- Seated thigh and knee in neutral trousers -->
+  <path d="M126 110h130v174l192 8c28 2 44 20 46 48l10 132h-58l-8-112-304-6Z" fill="#546B76" stroke="#102A35" stroke-width="2.5" stroke-linejoin="round" />
+
+  <!-- Outer mid-thigh target highlight -->
+  <ellipse cx="348" cy="300" rx="46" ry="26" fill="#E8F6F4" stroke="#16A69A" stroke-width="2.5" stroke-dasharray="6 4" />
+
+  <!-- Unlabeled trainer-style auto-injector held perpendicular (90 deg) against outer mid-thigh -->
+  <rect x="330" y="136" width="36" height="162" rx="8" fill="#FFFFFF" stroke="#102A35" stroke-width="2.5" />
+  <rect x="330" y="264" width="36" height="34" rx="4" fill="#16A69A" stroke="#102A35" stroke-width="2.5" />
+  <rect x="330" y="136" width="36" height="22" rx="6" fill="#3B5360" stroke="#102A35" stroke-width="2.5" />
+
+  <!-- Hand gripping the middle barrel cleanly (no fingers over ends) -->
+  <path
+    d="M366 178h56l82-20v44l-78 24h-60c-12 0-20-8-20-24s8-24 20-24Z"
+    fill="#F0DEC8"
+    stroke="#102A35"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+  <path d="M324 188h32M324 204h32M324 220h32" stroke="#102A35" stroke-width="2.5" stroke-linecap="round" />
+</svg>

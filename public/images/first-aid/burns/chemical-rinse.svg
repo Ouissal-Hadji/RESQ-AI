@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="540" viewBox="0 0 720 540" fill="none">
+  <rect width="720" height="540" fill="#F7F5F0" />
+  <!-- Basin -->
+  <path d="M120 384h350l-34 92H154l-34-92Z" fill="#ECE8E0" stroke="#102A35" stroke-width="2.5" stroke-linejoin="round" />
+  <!-- Faucet on viewer left -->
+  <path d="M150 384V146c0-42 28-72 68-72h54c32 0 56 24 56 54v22h-30v-18c0-16-12-28-28-28h-50c-22 0-40 18-40 42v238h-30Z" fill="#DCE3E6" stroke="#102A35" stroke-width="2.5" />
+
+  <!-- Water stream flushing continuously downward off tilted arm -->
+  <path
+    d="M294 150h36c2 46 6 102 10 144l-54 114h-42l48-114c2-42 2-98 2-144Z"
+    fill="#BCE6E2"
+    stroke="#16A69A"
+    stroke-width="2"
+    opacity="0.85"
+  />
+
+  <!-- Forearm angled cleanly downward toward sink so runoff avoids upper arm/body -->
+  <path d="M580 120l48 76-110 70-48-76Z" fill="#3B5360" stroke="#102A35" stroke-width="2.5" stroke-linejoin="round" />
+  <path
+    d="M474 194l-166 106c-18 12-40 24-56 44-8 10-2 20 8 18 14-2 24-10 34-16l-24 28c-6 8-2 18 6 18 8 0 18-8 26-16l22-22-14 26c-4 8 2 16 10 14 10-2 18-14 26-26l22-34 152-94Z"
+    fill="#F0DEC8"
+    stroke="#102A35"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+</svg>
